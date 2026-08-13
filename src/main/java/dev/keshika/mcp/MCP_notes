@@ -1,0 +1,12 @@
+Model Context Protocol (MCP)
+    - build agents and complex workflows
+    - provides:
+        - pre-built integrations that LLM can directly plug into
+        - flexibility to switch between LLM providers and vendors
+        - best practices for securing data within infrastructure
+    - client server architecture
+        - host application can connect to multiple servers
+        - host (Claude, IDEs, Tools)
+  - transports:
+    - provide foundation for communication between host and server
+    - standard input/output (stdio), server-sent events (SSE)
